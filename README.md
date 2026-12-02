@@ -1,84 +1,41 @@
-**# Sales Performance \& Business Analytics Dashboard**
+# Sales Performance & Business Analytics Dashboard
 
+## Project Overview
+An interactive business intelligence and analytics dashboard developed in **Microsoft Power BI** to evaluate retail sales performance, regional profitability, seasonal demand trends, and product-level revenue drivers.
 
+![Sales Performance Dashboard](dashboard.png)
 
-\## **Project Overview**
+## Tools & Technologies
+- **Microsoft Power BI** (Data Modeling, DAX, Interactive Visuals)
+- **Power Query** (ETL, Data Cleaning & Type Standardization)
+- **Microsoft Excel** (Source Data Inspection)
 
-An interactive business analytics dashboard developed using Microsoft Power BI to analyze sales, profit, product performance, and regional business trends.
+## Dataset
+Sample Superstore retail dataset (`Orders`, `Returns`, and `People` tables) containing 5,009 orders across customer segments, product categories, regions, sales, discounts, quantities, and profit records.
 
+## Data Preparation & Modeling
+- Imported multi-sheet Excel data into Power BI and promoted lookup headers (`People` and `Returns`).
+- Standardized column data types (`Date` for Order/Ship dates, `Decimal Number` for Sales/Profit/Discount, `Whole Number` for Quantity, and `Text` for IDs) in Power Query.
+- Audited `Order ID`, `Category`, and `Region` fields for nulls while preserving multi-item order granularity.
+- Created custom **DAX measures** for `Total Sales` (**$2.33M**), `Total Profit` (**$292.30K**), `Total Orders` (**5,009**), `Total Quantity`, `Profit Margin` (**12.56%**), and `Average Order Value`.
 
+## Dashboard Features
+- **Executive KPI Banner:** Real-time cards for Total Sales, Total Orders, Total Profit, and Profit Margin.
+- **Interactive Slicers:** Dynamic cross-filtering by **Region** (`Central`, `East`, `South`, `West`), **Customer Segment** (`Consumer`, `Corporate`, `Home Office`), and **Category** (`Furniture`, `Office Supplies`, `Technology`).
+- **Analytical Visuals:**
+  - *Sales by Category* (Clustered Column Chart)
+  - *Profit by Region* (Clustered Bar Chart)
+  - *Monthly Sales Trend* (Jan–Dec Seasonality Line Chart)
+  - *Top 10 Products by Sales* (Top-N Horizontal Bar Chart)
 
-\## **Tools \& Technologies**
+## Key Business Insights
+1. **Category Revenue Leadership:** **Technology** generates the highest revenue (~$836K), followed closely by **Furniture** (~$754K) and **Office Supplies** (~$732K).
+2. **Regional Profitability:** The **West** region leads in net profit (~$110K), followed by **East** (~$94K), while **Central** lags (~$40K) despite strong order volume.
+3. **High-Revenue, Low-Margin Leakage:** **Furniture** drives the second-highest top-line sales (~$754K) but delivers the weakest profit margin due to heavy discounting on bulky sub-categories like Tables and Bookcases.
+4. **Seasonal Demand Cycles:** Sales dip in **February** (~$60K), spike in **March** (~$208K), and surge sharply during Q4 in **September** (~$310K), **November** (~$355K), and **December** (~$330K).
+5. **Top Product Driver:** The *Canon imageCLASS 2200 Advanced Copier* is the #1 revenue-generating product across the catalog (~$61.6K).
 
-\- Microsoft Power BI
-
-\- Power Query
-
-\- DAX
-
-\- Microsoft Excel
-
-
-
-\## **Dataset**
-
-Sample Superstore sales dataset containing order, customer, product, shipping, sales, discount, quantity, and profit information.
-
-
-
-\## **Dashboard Features**
-
-\- Total Sales, Total Profit, Total Orders, and Profit Margin KPIs
-
-\- Sales analysis by product category
-
-\- Profit analysis by region
-
-\- Monthly sales trend analysis
-
-\- Top 10 products by sales
-
-\- Interactive Region, Category, and Segment slicers
-
-
-
-\## **Data Preparation**
-
-\- Imported Excel data into Power BI
-
-\- Checked data quality and duplicate Row IDs
-
-\- Applied appropriate column data types
-
-\- Created DAX measures for business metrics
-
-
-
-\## **Business Insights**
-
-(To be completed after analyzing the actual dashboard results.)
-
-
-
-\## **Project Files**
-
-\- PowerBI: Interactive Power BI dashboard
-
-\- Dataset: Original Excel dataset
-
-\- Screenshots: Dashboard screenshots
-
-\- Documentation: Project documentation
-
-
-
-\## **Key Learning Outcomes**
-
-\- Data cleaning and transformation using Power Query
-
-\- DAX measures and calculations
-
-\- Interactive dashboard development
-
-\- Business data analysis and visualization
-
+## Repository Files
+- `Sales_Performance_Analytics.pbix` — Interactive Power BI Desktop report file
+- `dashboard.png` — High-resolution dashboard preview
+- `README.md` — Project documentation and analytical findings

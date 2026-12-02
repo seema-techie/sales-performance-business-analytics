@@ -29,11 +29,11 @@ Sample Superstore retail dataset (`Orders`, `Returns`, and `People` tables) cont
   - *Top 10 Products by Sales* (Top-N Horizontal Bar Chart)
 
 ## Key Business Insights
-1. **Category Revenue Leadership:** **Technology** generates the highest revenue (~$836K), followed closely by **Furniture** (~$754K) and **Office Supplies** (~$732K).
-2. **Regional Profitability:** The **West** region leads in net profit (~$110K), followed by **East** (~$94K), while **Central** lags (~$40K) despite strong order volume.
-3. **High-Revenue, Low-Margin Leakage:** **Furniture** drives the second-highest top-line sales (~$754K) but delivers the weakest profit margin due to heavy discounting on bulky sub-categories like Tables and Bookcases.
-4. **Seasonal Demand Cycles:** Sales dip in **February** (~$60K), spike in **March** (~$208K), and surge sharply during Q4 in **September** (~$310K), **November** (~$355K), and **December** (~$330K).
-5. **Top Product Driver:** The *Canon imageCLASS 2200 Advanced Copier* is the #1 revenue-generating product across the catalog (~$61.6K).
+1. **Category Revenue Leadership:** **Technology** generates the highest revenue (approx. $836K), followed closely by **Furniture** (approx. $754K) and **Office Supplies** (approx. $732K).
+2. **Regional Profitability:** The **West** region leads in net profit (approx. $110K), followed by **East** (approx. $94K), while **Central** lags (approx. $40K) despite strong order volume.
+3. **High-Revenue, Low-Margin Leakage:** **Furniture** drives the second-highest top-line sales (approx. $754K) but delivers the weakest profit margin due to heavy discounting on bulky sub-categories like Tables and Bookcases.
+4. **Seasonal Demand Cycles:** Sales dip in **February** (approx. $60K), spike in **March** (approx. $208K), and surge sharply during Q4 in **September** (approx. $310K), **November** (approx. $355K), and **December** (approx. $330K).
+5. **Top Product Driver:** The *Canon imageCLASS 2200 Advanced Copier* is the #1 revenue-generating product across the catalog (approx. $61.6K).
 
 ## Repository Files
 - `Sales_Performance_Analytics.pbix` — Interactive Power BI Desktop report file
